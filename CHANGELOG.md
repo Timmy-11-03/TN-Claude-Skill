@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0
+- Add `tn-project-workspace` skill: token-efficient project folder (CLAUDE.md, STATE.md, specs), PowerShell generator and templates. Script not yet tested on Windows.
+- Naming conventions: non-Revit skills use the `tn-` prefix.
+
 ## 0.4.0
 - Add `revit-install-mcp` skill: installer script + guide for setting up Revit MCP (mcp-server-for-revit-python) on a new machine.
 - Installer script installs Git and uv itself when winget is missing (asks Y/N first, `-Yes` to skip; Git installer SHA256-verified when published).
