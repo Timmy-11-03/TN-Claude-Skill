@@ -4,6 +4,7 @@ Applies to every skill in `skills/`. Validate with `python scripts/build.py list
 
 ## Skill names
 - Pattern: `revit-<verb>-<object>` in lowercase kebab-case, max 64 characters.
+- Non-Revit skills use `tn-<object>` (e.g. `tn-project-workspace`).
 - The folder name must equal the `name` field in SKILL.md.
 - One skill = one job. Chain jobs with an orchestrator skill (e.g. `revit-qa-pipeline`).
 - Never include "claude" or "anthropic" in a name.

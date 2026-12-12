@@ -20,9 +20,13 @@ TN-Claude-Skill/
 │   │   ├── SKILL.md
 │   │   ├── scripts/install-revit-mcp.ps1
 │   │   └── references/install-guide.md
-│   └── revit-model-qa/
+│   ├── revit-model-qa/
+│   │   ├── SKILL.md
+│   │   └── references/checklist.md
+│   └── tn-project-workspace/
 │       ├── SKILL.md
-│       └── references/checklist.md
+│       ├── scripts/new-project.ps1
+│       └── templates/
 ├── templates/
 │   ├── skill-template/          # generic skill template
 │   └── revit-audit-skill/       # template for read-only Revit audit skills
@@ -36,6 +40,7 @@ TN-Claude-Skill/
 | revit-change-case | write | Change case of sheet names, view names and text parameters |
 | revit-install-mcp | setup | Install and connect Revit MCP to Claude on a new machine |
 | revit-model-qa | audit | BIM QA: naming, empty parameters, warnings, handover report |
+| tn-project-workspace | setup | Create and run a token-efficient project folder |
 
 ## Common tasks
 
